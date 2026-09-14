@@ -26,6 +26,10 @@ ln -s $DOTFILES/nvim $HOME/.config/nvim
 rm -rf $HOME/.config/atuin
 ln -s $DOTFILES/atuin $HOME/.config/atuin
 
+# Zed
+rm -rf $HOME/.config/zed
+ln -s $DOTFILES/zed $HOME/.config/zed
+
 # starship
 rm -rf $HOME/.config/starship.toml
 ln -s $DOTFILES/starship/starship.toml $HOME/.config/starship.toml
@@ -37,4 +41,3 @@ ln -s $DOTFILES/starship/starship.toml $HOME/.config/starship.toml
 # kitty
  rm -rf $HOME/.config/lsd
  ln -s $DOTFILES/lsd $HOME/.config/lsd
-

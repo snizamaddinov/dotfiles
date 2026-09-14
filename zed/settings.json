@@ -1,0 +1,188 @@
+// Minimal Zed-native settings, carrying over the useful editor preferences.
+{
+  "global_lsp_settings": {
+    "button": false
+  },
+  "scrollbar": {
+    "git_diff": true
+  },
+  "toolbar": {
+    "agent_review": false,
+    "selections_menu": false,
+    "quick_actions": false,
+    "breadcrumbs": false
+  },
+  "hover_popover_enabled": false,
+  "auto_update": false,
+  "reduce_motion": "on",
+  "gutter": {
+    "runnables": false,
+    "bookmarks": false,
+    "breakpoints": false
+  },
+  "which_key": {
+    "enabled": true
+  },
+  "file_finder": {
+    "file_icons": true
+  },
+  "bottom_dock_layout": "full",
+  "tabs": {
+    "file_icons": false,
+    "git_status": false,
+    "show_close_button": "hidden",
+    "show_diagnostics": "off"
+  },
+  "tab_bar": {
+    "show_nav_history_buttons": false,
+    "show_tab_bar_buttons": false,
+    "show": true
+  },
+  "title_bar": {
+    "show_menus": false,
+    "button_layout": "platform_default",
+    "show_project_items": false,
+    "show_worktree_name": false,
+    "show_branch_name": false,
+    "show_branch_status_icon": false,
+    "show_user_picture": false,
+    "show_user_menu": false,
+    "show_sign_in": false,
+    "show_onboarding_banner": false
+  },
+  "search": {
+    "button": false
+  },
+  "diagnostics": {
+    "button": false
+  },
+  "status_bar": {
+    "active_encoding_button": "non_utf8",
+    "cursor_position_button": false,
+    "active_language_button": false
+  },
+  "outline_panel": {
+    "button": false
+  },
+  "git_panel": {
+    "dock": "left",
+    "button": false
+  },
+  "terminal": {
+    "button": false,
+    "dock": "bottom",
+    "option_as_meta": true,
+    "copy_on_select": true
+  },
+  "git": {
+    "branch_picker": {
+      "show_author_name": true
+    },
+    "inline_blame": {
+      "enabled": false
+    },
+    "blame": {
+      "show_avatar": false
+    }
+  },
+  "disable_ai": true,
+  "collaboration_panel": {
+    "button": false
+  },
+  "debugger": {
+    "format_dap_log_messages": false,
+    "log_dap_communications": false,
+    "save_breakpoints": false,
+    "button": false
+  },
+  "vim_mode": false,
+  "agent": {
+    "button": false,
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "icon_theme": "Zed (Default)",
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "project_panel": {
+    "button": false,
+    "default_width": 210,
+    "entry_spacing": "standard",
+    "indent_size": 16,
+    "indent_guides": {
+      "show": "never"
+    },
+    "scrollbar": {
+      "show": "auto",
+      "horizontal_scroll": false
+    },
+    "git_status_indicator": true,
+    "show_diagnostics": "off",
+    "bold_folder_labels": true,
+    "hide_gitignore": false,
+    "dock": "left",
+    "auto_reveal_entries": false
+  },
+  "base_keymap": "VSCode",
+  "preview_tabs": {
+    "enable_preview_from_project_panel": true,
+    "enabled": false,
+    "enable_keep_preview_on_code_navigation": true
+  },
+  "show_signature_help_after_edits": false,
+  "auto_signature_help": false,
+  "minimap": {
+    "show": "never"
+  },
+  "cli_default_open_behavior": "new_window",
+  "use_system_window_tabs": true,
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 1000
+    }
+  },
+  "buffer_font_family": "TX-02",
+  "buffer_line_height": "standard",
+  "ui_font_family": ".SystemUIFont",
+  "show_whitespaces": "trailing",
+  "soft_wrap": "editor_width",
+  "ui_font_size": 13,
+  "buffer_font_size": 14.0,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "One Dark"
+  },
+  "profiles": {
+    "OnlyEditor": {
+      "settings": {}
+    },
+    "Python": {
+      "settings": {
+        "buffer_font_size": 13.0,
+        "hover_popover_enabled": true,
+        "hover_popover_delay": 1300
+      }
+    },
+    "C/C++": {
+      "settings": {
+        "buffer_font_family": "MonoLisa"
+      }
+    },
+    "PHP": {
+      "settings": {}
+    },
+    "DatabaseViewer": {
+      "settings": {}
+    },
+    "remote-connect": {
+      "settings": {}
+    }
+  }
+}

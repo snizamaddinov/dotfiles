@@ -1,0 +1,33 @@
+// Zed key bindings mapped from the VSCodium user and profile keybindings.
+[
+  {
+    "bindings": {
+      "cmd-l": "pane::RevealInProjectPanel",
+      "cmd-shift-r": "pane::RevealInProjectPanel",
+      "cmd-1": "project_panel::Toggle",
+      "cmd-0": "git_panel::Toggle",
+      "cmd-u": "terminal_panel::Toggle",
+      "cmd-r": "projects::OpenRecent",
+      "ctrl-e": "command_palette::Toggle",
+      "cmd-b": null,
+      "cmd-shift-e": null,
+      "ctrl-r": null,
+      "ctrl-`": null,
+      "cmd-k r": null
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "cmd-k cmd-f": "editor::Format",
+      "alt-shift-f": null
+    }
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "cmd--": "project_panel::CollapseAllEntries",
+      "cmd-left": null
+    }
+  }
+]
