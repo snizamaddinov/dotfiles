@@ -28,9 +28,10 @@
   },
   "bottom_dock_layout": "full",
   "tabs": {
+    "close_position": "right",
     "file_icons": false,
     "git_status": false,
-    "show_close_button": "hidden",
+    "show_close_button": "always",
     "show_diagnostics": "off"
   },
   "tab_bar": {
