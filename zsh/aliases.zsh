@@ -29,6 +29,7 @@ alias buildo="docker compose -f docker-compose.yaml -f docker-compose.override.y
 alias adminer="cdlaradock && docker compose up adminer -d && 1 && clear"
 alias mysql="cdlaradock && docker compose up mysql -d && 1 && clear"
 alias phoenix="cdai && cd ../phoenix-service && docker compose -f compose.phoenix.yaml -f compose.override.yaml up -d && 2"
+alias phoenixd="cdai && cd ../phoenix-service && docker compose -f compose.phoenix.yaml -f compose.override.yaml down && 2"
 alias masterai="cdai && docker compose -f compose.master.yaml -f compose.override.yaml up"
 
 # CD shortcuts
@@ -61,4 +62,4 @@ alias brewinstall="HOMEBREW_NO_AUTO_UPDATE=1 brew install"
 # shortcuts
 alias ip="curl https://icanhazip.com"
 alias dig="dig +short"
-
+alias copy="pbcopy"
