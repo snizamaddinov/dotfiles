@@ -1,5 +1,25 @@
-#/bin/bash
+#!/bin/bash
 DOTFILES="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+if [[ "${1:-}" == "--fish" ]]; then
+    fish_config_dir="${XDG_CONFIG_HOME:-$HOME/.config}/fish"
+    fish_config="$fish_config_dir/config.fish"
+    fish_source="$DOTFILES/fish/config.fish"
+
+    if [[ -e "$fish_config" || -L "$fish_config" ]]; then
+        if [[ ! "$fish_config" -ef "$fish_source" ]]; then
+            printf 'Fish config already exists at %s\n' "$fish_config" >&2
+            exit 1
+        fi
+    fi
+
+    command -v fish >/dev/null || brew install fish || exit 1
+    mkdir -p "$fish_config_dir" || exit 1
+    if [[ ! "$fish_config" -ef "$fish_source" ]]; then
+        ln -s "$fish_source" "$fish_config" || exit 1
+    fi
+    exit 0
+fi
 
 
 # Dotfiles link
@@ -23,26 +43,26 @@ rm -rf $HOME/.config/nvim
 ln -s $DOTFILES/nvim $HOME/.config/nvim
 
 # atuin
-rm -rf $HOME/.config/atuin
-ln -s $DOTFILES/atuin $HOME/.config/atuin
+#rm -rf $HOME/.config/atuin
+#ln -s $DOTFILES/atuin $HOME/.config/atuin
 
 # Zed
-rm -rf $HOME/.config/zed
-ln -s $DOTFILES/zed $HOME/.config/zed
+#rm -rf $HOME/.config/zed
+#ln -s $DOTFILES/zed $HOME/.config/zed
 
 # starship
-rm -rf $HOME/.config/starship.toml
-ln -s $DOTFILES/starship/starship.toml $HOME/.config/starship.toml
+#rm -rf $HOME/.config/starship.toml
+#ln -s $DOTFILES/starship/starship.toml $HOME/.config/starship.toml
 
 # kitty
- rm -rf $HOME/.config/kitty
- ln -s $DOTFILES/kitty $HOME/.config/kitty
+#rm -rf $HOME/.config/kitty
+#ln -s $DOTFILES/kitty $HOME/.config/kitty
 
-# kitty
- rm -rf $HOME/.config/lsd
- ln -s $DOTFILES/lsd $HOME/.config/lsd
+# lsd
+rm -rf $HOME/.config/lsd
+ln -s $DOTFILES/lsd $HOME/.config/lsd
 
 # rex
-rm -rf $HOME/.config/rex
-ln -s $DOTFILES/rex $HOME/.config/rex
+#rm -rf $HOME/.config/rex
+#ln -s $DOTFILES/rex $HOME/.config/rex
 

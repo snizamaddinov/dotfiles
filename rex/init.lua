@@ -46,7 +46,7 @@ return {
   unfocused_opacity = 0.8,
 
   -- Terminal Behavior
-  scrollback_limit = 10000,
+ -- scrollback_limit = 10000,
   copy_on_select = true,
   hide_mouse_when_typing = true,
   option_as_alt = true,
